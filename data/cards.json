@@ -1,0 +1,50 @@
+[
+  {
+    "image": "./assets/apple.png",
+    "name": "Apple"
+  },
+  {
+    "image": "./assets/blueberry.png",
+    "name": "Blueberry"
+  },
+  {
+    "image": "./assets/cherry.png",
+    "name": "Cherry"
+  },
+  {
+    "image": "./assets/peach.png",
+    "name": "Peach"
+  },
+  {
+    "image": "./assets/strawberry.png",
+    "name": "Strawberry"
+  },
+  {
+    "image": "./assets/watermelon.png",
+    "name": "Watermelon"
+  },
+  {
+    "image": "./assets/apple.png",
+    "name": "Apple"
+  },
+  {
+    "image": "./assets/blueberry.png",
+    "name": "Blueberry"
+  },
+  {
+    "image": "./assets/cherry.png",
+    "name": "Cherry"
+  },
+  {
+    "image": "./assets/peach.png",
+    "name": "Peach"
+  },
+  {
+    "image": "./assets/strawberry.png",
+    "name": "Strawberry"
+  },
+  {
+    "image": "./assets/watermelon.png",
+    "name": "Watermelon"
+  }
+]

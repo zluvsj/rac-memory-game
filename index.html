@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Card Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Laluan Memori Keretapi</h1>
+  
+  <div class="stats">
+    <p>Cubaan: <span class="score">0</span></p>
+    <p>Masa: <span class="timer">0</span> saat</p>
+  </div>
+
+  <div class="stats">
+    <p>🏆 Cubaan Terbaik: <span class="best-score">--</span></p>
+    <p>⏱ Masa Terbaik: <span class="best-time">--</span> saat</p>
+  </div>
+
+  <div class="grid-container"></div>
+
+  <div class="actions">
+    <button onclick="restart()">Restart</button>
+  </div>
+
+  <!-- Win message -->
+  <div class="win-message hidden">
+    <div class="win-box">
+      <h2>🎉 Tahniah Anda Berjaya! 🎉</h2>
+      <p>Cubaan: <span class="final-score">0</span></p>
+      <p>Masa: <span class="final-time">0</span> saat</p>
+      <input type="text" id="playerName" placeholder="Enter your name" />
+      <button onclick="saveResult()">Simpan</button>
+      <button onclick="restart()">Main Semula</button>
+    </div>
+  </div>
+
+  <!-- Leaderboard -->
+  <div class="leaderboard">
+    <h2>🏅 Leaderboard</h2>
+    <ol class="leaderboard-list"></ol>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
